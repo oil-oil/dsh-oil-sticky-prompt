@@ -83,3 +83,6 @@ Rebuild `lib/` after source changes. The published GitHub tree includes `lib/ind
 ---
 
 This is an independent community project and is not affiliated with or endorsed by DeepSeek.
+## Related reading
+
+- [《一文读懂 DeepSeek Super-agent》](https://book.oiloil.org/articles/deepseek-super-agent-architecture?utm_source=github&utm_medium=referral&utm_campaign=dsh-oil-sticky-prompt-readme) — Chinese notes on DeepSeek Agent & Harness on [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=dsh-oil-sticky-prompt-readme).
